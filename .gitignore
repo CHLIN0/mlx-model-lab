@@ -1,0 +1,37 @@
+# Model weights (go to HuggingFace, not git)
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.gguf
+*.ckpt
+
+# Large files
+*.tar.gz
+*.zip
+*.dmg
+
+# Conversion working directories
+/workspace/
+/output/
+/downloads/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.*
+
+# HuggingFace cache
+.cache/
